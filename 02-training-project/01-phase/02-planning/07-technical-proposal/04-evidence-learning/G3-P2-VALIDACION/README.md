@@ -89,6 +89,7 @@ La [historia completa de commits del repositorio](https://github.com/TheKelex/AD
 | Herramienta | Uso | Parte | Verificación |
 |---|---|---|---|
 | Copilot en VS Code | Organización documental, cálculos y coherencia | B1-B7 | Contraste de cifras con P1, revisión de fórmulas y fuentes públicas |
+| Gemini Notebook | Generacion de diapositivas | B4 | Verifique lo diseñado, orqueste cambios y realiza la sustenacion ante la contraparte |
 
 ## 9. Declaración de autoría
 
